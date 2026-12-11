@@ -230,8 +230,8 @@ document.getElementById('team').innerHTML=team.map(p=>`<article class="pro"><div
 
 const pil=[
 {h:"L'accueil en douceur",c:"#d0eaea",l:["Une familiarisation d'environ 15 jours avec l'assistante maternelle référente, plus si besoin","Le doudou ou la tétine sont les bienvenus","Des transmissions écrites chaque matin et chaque soir","Un album photo de la famille pour faire le lien avec la maison"]},
-{h:"Les soins du quotidien",c:"#f2aaae",l:["Repas livrés par Les Bocaux de Mamie, goûter fourni par la MAM","Biberon dans les bras, puis double cuillère vers l'autonomie","On goûte à tout, sans jamais forcer","Deux dortoirs, un lit attribué à chaque enfant, une surveillance constante pendant la sieste"]},
-{h:"L'éveil et le développement",c:"#d0acd0",l:["Motricité libre : l'enfant n'est jamais mis dans une position qu'il n'a pas acquise seul","Jeu libre et rotation régulière des jouets","Ateliers sensoriels quotidiens : toucher, ouïe, odorat, vue, goût","Égalité filles-garçons : tous les jeux pour tous"]},
+{h:"Les soins du quotidien",c:"#f2aaae",l:["Repas livrés par Les Bocaux de Mamie, goûter fourni par la MAM","Double cuillère pour accompagner l'enfant vers l'autonomie","On goûte à tout, sans jamais forcer","Deux dortoirs, un lit attribué à chaque enfant, une surveillance constante pendant la sieste"]},
+{h:"L'éveil et le développement",c:"#d0acd0",l:["Motricité libre : l'enfant n'est jamais mis dans une position qu'il n'a pas acquise seul","Jeu libre et rotation régulière des jouets","Ateliers : peinture, pâte à modeler, manipulation, parcours de motricité, chansons, comptines, éveil corporel, danse","Égalité filles-garçons : tous les jeux pour tous"]},
 {h:"La place des familles",c:"#f2c09c",l:["Vous entrez avec votre enfant pour une séparation en douceur","Fêtes, spectacles et sorties partagés au fil de l'année","Une association dont chaque famille est membre"]},
 {h:"Chaque enfant compte",c:"#abc293",l:["Accueil des enfants en situation de handicap ou atteints de maladie chronique, étudié en équipe","Mise en place de PAI et de PAP selon les besoins","Un entretien avec les parents pour adapter nos pratiques"]},
 {h:"Sécurité et santé",c:"#d0eaea",l:["Locaux conformes aux exigences de la PMI","Jouets, linge et locaux nettoyés et désinfectés régulièrement","Aucun médicament sans ordonnance et autorisation parentale","Lien étroit avec la PMI pour la protection de l'enfant"]}];
@@ -239,8 +239,8 @@ document.getElementById('pillars').innerHTML=pil.map(p=>`<div class="pil" style=
 
 const day=[
 {t:"7h30 – 9h30",b:"Accueil",p:"Transmissions avec vous, retrouvailles, jeu libre."},
-{t:"Matinée",b:"Ateliers & sorties",p:"Éveil sensoriel, motricité, RPE, parc ou médiathèque."},
-{t:"Midi",b:"Repas",p:"À table à hauteur d'enfant, puis lavage des mains et du visage devant le miroir."},
+{t:"Matinée",b:"Ateliers & sorties",p:"Ateliers, balade à pied ou en poussette, RPE, parc ou médiathèque."},
+{t:"Midi",b:"Repas",p:"Un moment convivial, à table à hauteur d'enfant."},
 {t:"Début d'après-midi",b:"Sieste",p:"Endormissement accompagné, réveil spontané, à son rythme."},
 {t:"Après la sieste",b:"Goûter",p:"Un moment convivial, fourni par la MAM."},
 {t:"Jusqu'à 18h30",b:"Retrouvailles",p:"Jeux calmes et récit de la journée aux parents."}];
@@ -249,7 +249,8 @@ document.getElementById('day').innerHTML=day.map(d=>`<li><div class="t">${d.t}</
 const places=[
 {b:"Relais Petite Enfance",s:"Des matinées d'activités chaleureuses avec d'autres tout-petits."},
 {b:"Médiathèque",s:"Emprunt de livres, histoires, et l'espace jeux des petits animé par LudoTolo."},
-{b:"Le parc",s:"Une aire de jeux sécurisée et adaptée, pour grimper et courir."}];
+{b:"Le parc",s:"Une aire de jeux sécurisée et adaptée, pour grimper et courir."},
+{b:"Les balades",s:"À pied ou en poussette, dans le quartier, quand le temps le permet."}];
 document.getElementById('places').innerHTML=places.map(p=>`<div><b>${p.b}</b><span>${p.s}</span></div>`).join('');
 
 const steps=[
